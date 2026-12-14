@@ -15,6 +15,7 @@ your clips to check its work, and those go to Anthropic like anything else you s
 ## What you need
 
 - [Claude Code](https://claude.com/claude-code), in the terminal or the Code tab of the desktop app
+- [Git](https://git-scm.com/downloads), for the two install commands below. Windows: `winget install Git.Git`, then open a new terminal. Not needed if you install by hand.
 - Python 3.10 or newer, with two packages: `python -m pip install numpy pillow`
 - FFmpeg. Windows: `winget install Gyan.FFmpeg`. Mac: `brew install ffmpeg`. Linux: use your package manager.
 - Recordings with the normal Valorant HUD, and a song file you are allowed to use
@@ -57,6 +58,25 @@ The script also works by itself. See [the edit format](skills/valorant-montage/r
 ```
 python skills/valorant-montage/scripts/montage.py --help
 ```
+
+## Credits
+
+Thank you to the people behind these projects.
+
+**This tool runs on:**
+
+- [FFmpeg](https://github.com/FFmpeg/FFmpeg): reads your recordings, and writes the video and sound
+- [NumPy](https://github.com/numpy/numpy): finds the kills and the beats, and mixes the sound
+- [Pillow](https://github.com/python-pillow/Pillow): draws the zooms, motion blur, flashes and words
+
+**Used in the project this tool grew out of** (not needed to use it):
+
+- [HyperFrames](https://github.com/heygen-com/hyperframes) by HeyGen and [GSAP](https://github.com/greensock/GSAP): the animated intro, words and outro of the original montages
+- [graphify](https://github.com/Graphify-Labs/graphify): mapped the original code
+- [faster-whisper](https://github.com/SYSTRAN/faster-whisper): captions in the Shorts maker it started from
+
+Made by GamingGod with [Claude Code](https://claude.com/claude-code). None of these projects' code is copied into this
+repository, and they don't endorse it. Each has its own licence.
 
 ## Licence
 
