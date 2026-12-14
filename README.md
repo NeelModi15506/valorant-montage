@@ -2,6 +2,11 @@
 
 Give Claude your Valorant recordings and a song. It finds your kills, puts them on the beat, and makes the montage.
 
+[![Five seconds of a Valorant montage: four kills with fast cuts between them (click to watch it all on YouTube)](assets/demo.gif)](https://www.youtube.com/watch?v=jUUTQexMfmY)
+
+**▶ [Watch the full montage with sound on YouTube](https://www.youtube.com/watch?v=jUUTQexMfmY).** It was made with the first version of this
+tool. Its freeze-and-rewind intro, lyrics and logo outro were custom extras that aren't included here.
+
 - **Finds your kills** by reading the kill feed in your recordings
 - **Finds the tempo and the drop** in your song
 - **Every kill lands on a beat**, with slow motion, a flash, camera shake and the real gun sound from your recording
@@ -14,33 +19,51 @@ your clips to check its work, and those go to Anthropic like anything else you s
 
 ## What you need
 
-- [Claude Code](https://claude.com/claude-code), in the terminal or the Code tab of the desktop app
-- [Git](https://git-scm.com/downloads), for the two install commands below. Windows: `winget install Git.Git`, then open a new terminal. Not needed if you install by hand.
-- Python 3.10 or newer, with two packages: `python -m pip install numpy pillow`
-- FFmpeg. Windows: `winget install Gyan.FFmpeg`. Mac: `brew install ffmpeg`. Linux: use your package manager.
-- Recordings with the normal Valorant HUD, and a song file you are allowed to use
+- **Claude Code**, which comes with a paid Claude plan. Use the **Code** tab in the [Claude desktop app](https://claude.com/download), or
+  [Claude Code in a terminal](https://claude.com/claude-code). The normal Claude chat, website and phone app can't do this, because
+  the video is made on your computer.
+- **Your Valorant recordings**, with the normal game HUD showing
+- **A song file** (such as an mp3) that you are allowed to use
+- **Python and FFmpeg**, two free programs. Claude checks for them and can help you install them, so you can skip this for now.
 
 Built and tested on Windows. Mac and Linux should work, but haven't been tested.
 
 ## Install
 
-In Claude Code in a terminal:
+### Desktop app (easiest)
+
+1. On this page, click the green **Code** button, then **Download ZIP**, and unzip it.
+2. Open the unzipped folder, then open `skills`. Inside is a folder called `valorant-montage`.
+3. Copy that folder into the `.claude\skills` folder in your user folder. Make the `skills` folder if it isn't there.
+   - Windows: `C:\Users\YOUR-NAME\.claude\skills\valorant-montage`
+   - Mac: `/Users/YOUR-NAME/.claude/skills/valorant-montage` (press Cmd+Shift+. to see hidden folders)
+4. Start a new session in the **Code** tab.
+
+You did it right if `SKILL.md` is directly inside that `valorant-montage` folder.
+
+### Terminal
+
+You need [Git](https://git-scm.com/downloads). Start Claude Code, and enter these one at a time:
 
 ```
 /plugin marketplace add NeelModi15506/valorant-montage
 /plugin install valorant-montage@valorant-montage
 ```
 
-Or by hand: download this repository (green **Code** button, then **Download ZIP**) and copy the folder
-`skills/valorant-montage` into `.claude/skills/` in your user folder. Then start a new session.
+### Python and FFmpeg, if you'd rather install them yourself
+
+- Python 3.10 or newer from [python.org](https://www.python.org/downloads/). On Windows, tick **Add python.exe to PATH**.
+  Then run `python -m pip install numpy pillow`.
+- FFmpeg. Windows: `winget install Gyan.FFmpeg`. Mac: `brew install ffmpeg`. Linux: use your package manager.
 
 ## Use
 
-Just ask:
+Tell Claude where your clips and song are, and the name you want in the intro:
 
 > Make me a Valorant montage. My clips are in D:\Clips and the song is D:\Music\song.mp3. My name is PLAYER ONE.
 
-Claude shows you a shortlist of kills, makes a quick preview, and changes it until you like it:
+Claude may ask a few questions and ask permission to run things. Then it shows you a shortlist of kills and makes a quick
+preview. Tell it what to change in normal words:
 
 > The second kill is hard to see. Make the last one land on the drop.
 
