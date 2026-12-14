@@ -1,0 +1,12 @@
+{
+  "name": "valorant-montage",
+  "description": "A Claude skill that makes beat-synced Valorant montages from your own recordings.",
+  "owner": { "name": "GamingGod" },
+  "plugins": [
+    {
+      "name": "valorant-montage",
+      "source": "./",
+      "description": "Make a beat-synced Valorant montage from your own recordings and a song."
+    }
+  ]
+}

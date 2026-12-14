@@ -1,0 +1,8 @@
+{
+  "name": "valorant-montage",
+  "version": "1.0.0",
+  "description": "Make a beat-synced Valorant montage from your own recordings and a song.",
+  "author": { "name": "GamingGod" },
+  "license": "MIT",
+  "keywords": ["valorant", "montage", "video", "gaming", "ffmpeg"]
+}

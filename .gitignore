@@ -1,0 +1,32 @@
+# nobody's clips, songs, fonts or renders belong in this repository
+*.mp4
+*.mkv
+*.mov
+*.webm
+*.avi
+*.ts
+*.mp3
+*.m4a
+*.wav
+*.flac
+*.ogg
+*.ttf
+*.otf
+*.png
+*.jpg
+*.jpeg
+*.webp
+kills.json
+montage*.json
+
+# Python, editors and computers
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env*
+.claude/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
